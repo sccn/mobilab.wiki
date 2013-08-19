@@ -2,9 +2,9 @@ MoBILAB toolbox for MATLAB is an analysis and visualization platform for Mobile 
 
 Makeig S, Gramann K, Jung T-P, Sejnowski TJ, Poizner (2009). Linking brain, mind and behavior: The promise of mobile brain/body imaging (MoBI). International Journal of Psychophysiology 73:985-100.
 
-===Screenshots===
+## Screenshots
 
-![Figure 1: MoBILAB's gui. Each step of processing is reflected on the tree structure embedded on the main gui. A pipeline can be automatically generated following any branch.](http://mobilab.googlecode.com/files/mobilab_gui.png)http://mobilab.googlecode.com/files/mobilab_gui.png
+![Figure 1: MoBILAB's gui. Each step of processing is reflected on the tree structure embedded on the main gui. A pipeline can be automatically generated following any branch.](http://mobilab.googlecode.com/files/mobilab_gui.png)
 
 ![Figure 2: Event-related potential associated to a reward auditory signal emitted after the participant found a hidden target. The figure on the top panel shows all the trials stacked, the figure at the bottom shows the ERP response after a wavelet-based denoising method (see erp_example on the Downloads section).](http://mobilab.googlecode.com/files/erp_target.png)
 
