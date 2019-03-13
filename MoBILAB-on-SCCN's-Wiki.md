@@ -1,1 +1,0 @@
-[MoBILAB on SCCN's Wiki](http://sccn.ucsd.edu/wiki/MoBILAB)
