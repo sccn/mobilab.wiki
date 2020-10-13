@@ -296,7 +296,7 @@ convention of calling 'mobilab' to objects from this class.
 <span id="cb3-6"><a href="#cb3-6" aria-hidden="true"></a><span class="co">% progress bar.</span></span>
 <span id="cb3-7"><a href="#cb3-7" aria-hidden="true"></a><span class="co">% </span></span>
 <span id="cb3-8"><a href="#cb3-8" aria-hidden="true"></a><span class="va">obj</span>.<span class="va">initStatusbar</span>( <span class="fl">1</span><span class="op">,</span> <span class="va">obj</span>.<span class="va">numberOfChannels</span><span class="op">,</span><span class="ss">&#39;Filtering...&#39;</span>)</span></code></pre></div>
-<p><a href="Mobilab_initstatusbar.png" title="wikilink"><img src="mobilab_initstatusbar.png"></a></p></td>
+<p><a href="Mobilab_initstatusbar.png" title="wikilink"><img src="Mobilab_initstatusbar.png"></a></p></td>
 </tr>
 <tr class="even">
 <td><p>statusbar</p></td>
@@ -321,7 +321,7 @@ convention of calling 'mobilab' to objects from this class.
 <span id="cb4-8"><a href="#cb4-8" aria-hidden="true"></a>   <span class="co">% filter obj.data(:, channel) </span></span>
 <span id="cb4-9"><a href="#cb4-9" aria-hidden="true"></a>   <span class="va">obj</span>.<span class="va">statusbar</span>( <span class="va">channel</span> )<span class="op">;</span></span>
 <span id="cb4-10"><a href="#cb4-10" aria-hidden="true"></a><span class="kw">end</span></span></code></pre></div>
-<p><a href="Mobilab_statusbar.png" title="wikilink"><img src="mobilab_statusbar.png"></a></p></td>
+<p><a href="Mobilab_statusbar.png" title="wikilink"><img src="Mobilab_statusbar.png"></a></p></td>
 </tr>
 </tbody>
 </table>
