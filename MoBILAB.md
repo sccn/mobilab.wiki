@@ -1023,7 +1023,7 @@ The code above will produce a figure that look like this:<br />
 <span id="cb5-3"><a href="#cb5-3" aria-hidden="true"></a><span class="va">cutoff</span> <span class="op">=</span> [<span class="fl">1</span> <span class="fl">128</span>]<span class="op">;</span> <span class="co">% assuming the sampling rate is &gt; 256 Hz</span></span>
 <span id="cb5-4"><a href="#cb5-4" aria-hidden="true"></a><span class="va">b</span> <span class="op">=</span> <span class="va">eegObj</span>.<span class="va">firDesign</span>( <span class="va">filterOrder</span><span class="op">,</span> <span class="ss">&#39;bandpass&#39;</span><span class="op">,</span> <span class="va">cutoff</span><span class="op">,</span> <span class="va">true</span>)<span class="op">;</span></span></code></pre></div>
 <p>This code will produce the following figure:<br />
-<a href="Firdesign.png" title="wikilink"><a href="file:firdesign.png"><img src="Firdesign.png"></a></a></p></td>
+<a href="Firdesign.png" title="wikilink"><a href="file:firdesign.png"><img src="FirDesign.png"></a></a></p></td>
 </tr>
 <tr class="even">
 <td><p>filter</p></td>
