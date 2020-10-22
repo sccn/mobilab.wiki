@@ -6,12 +6,12 @@ This page contains datasets and documentation to import these datasets
 
 ## Marius notes 
 
-Please find exemplary processing scripts and the respective data set here: [[Media:Mobilab-testing.zip]]
+Please find exemplary processing scripts and the respective data set here: [Mobilab-testing.zip](Mobilab-testing.zip)
 
 Remember that you also need the mobilab version that can be found at https://github.com/MariusKlug/mobilab (2018-09-12)
 
 ## Makoto's notes and data
-[[Audiomaze|Audiomaze]]
+[Audiomaze](Audiomaze)
 
-[[Media:MakotoCode.zip|Code]], also available at /data/mobi/Audiomaze/makoto/code
+[Code](MakotoCode.zip), also available at /data/mobi/Audiomaze/makoto/code
 
