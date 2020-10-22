@@ -60,7 +60,7 @@ Download movies demonstrating the effect of motion tracker correction:
 processing pipeline. The difference from the above is that it is not
 wrapped up as a EEGLAB plugin but Matlab functions. For non-rigid-body
 marker correction, it uses neural network. [updated preprocessing
-pipeline](https://github.com/sccn/mobilab/wiki/files/UpdatedPreprocessingPipeline.zip)
+pipeline](https://github.com/sccn/mobilab/wiki/files/UpdatedPreprocessingPipeline.zip).
 
 Acknowledgement
 ---------------
