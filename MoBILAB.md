@@ -266,7 +266,7 @@ convention of calling 'mobilab' to objects from this class.
 <td><p>Handle of the window.</p></td>
 <td><div class="sourceCode" id="cb1"><pre class="sourceCode matlab"><code class="sourceCode matlab"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true"></a> </span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true"></a><span class="va">mobilab</span>.<span class="va">gui</span><span class="op">;</span></span></code></pre></div>
-<p><img src="Mobilab_gui.png"></p></td>
+<p><img src="images/Mobilab_gui.png"></p></td>
 </tr>
 <tr class="even">
 <td><p>isGuiActive</p></td>
@@ -321,17 +321,17 @@ convention of calling 'mobilab' to objects from this class.
 <span id="cb4-8"><a href="#cb4-8" aria-hidden="true"></a>   <span class="co">% filter obj.data(:, channel) </span></span>
 <span id="cb4-9"><a href="#cb4-9" aria-hidden="true"></a>   <span class="va">obj</span>.<span class="va">statusbar</span>( <span class="va">channel</span> )<span class="op">;</span></span>
 <span id="cb4-10"><a href="#cb4-10" aria-hidden="true"></a><span class="kw">end</span></span></code></pre></div>
-<p><a href="Mobilab_statusbar.png" title="wikilink"><img src="Mobilab_statusbar.png"></a></p></td>
+<p><a href="images/Mobilab_statusbar.png" title="wikilink"><img src="images/Mobilab_statusbar.png"></a></p></td>
 </tr>
 </tbody>
 </table>
 
 
+
 [Go to MoBILAB
 classes](http://sccn.ucsd.edu/wiki/Mobilab_software#MoBILAB_classes)
 
-
-![Image:Data_ssource_classes.png](Data_ssource_classes.png)
+![Image:Data_ssource_classes.png](images/Data_ssource_classes.png)
 **Figure 2**: Data source hierarchy of classes.
 
 
@@ -363,7 +363,6 @@ Example:</p>
 <dl>
 <dt></dt>
 <dd>dataset_1 : filename_1_sessionUUID.hdr, filename_1_sessionUUID.bin<br />
-
 </dd>
 <dd>dataset_2 : filename_2_sessionUUID.hdr, filename_2_sessionUUID.bin<br />
 
@@ -659,7 +658,7 @@ classes](http://sccn.ucsd.edu/wiki/Mobilab_software#MoBILAB_classes)
 
 
 
-![Image:Stream_classes.png](Stream_classes.png)
+![Image:Stream_classes.png](images/Stream_classes.png)
 **Figure 3**: Data stream hierarchy of classes.
 
 
@@ -755,7 +754,7 @@ The class coreStreamObject serves as base to all stream objects.
 <span id="cb3-4"><a href="#cb3-4" aria-hidden="true"></a><span class="co">% observe that the following syntax is also valid</span></span>
 <span id="cb3-5"><a href="#cb3-5" aria-hidden="true"></a><span class="va">inspect</span>( <span class="va">eegObj</span> )<span class="op">;</span></span></code></pre></div>
 <p>The code above will produce a figure that look like this:<br />
-<a href="Inspect.png" title="wikilink"><a href="file:inspect.png"><img src="Inspect.png"></a></a></p></td>
+<a href="images/Inspect.png" title="wikilink"><a href="file:inspect.png"><img src="images/Inspect.png"></a></a></p></td>
 </tr>
 <tr class="even">
 <td><p>segmenting</p></td>
@@ -892,10 +891,11 @@ The class coreStreamObject serves as base to all stream objects.
 <span id="cb11-2"><a href="#cb11-2" aria-hidden="true"></a><span class="va">eegObj</span> <span class="op">=</span> <span class="va">mobilab</span>.<span class="va">allStreams</span>.<span class="va">item</span>{ <span class="va">eegItem</span> }<span class="op">;</span></span>
 <span id="cb11-3"><a href="#cb11-3" aria-hidden="true"></a><span class="va">eegObj</span>.<span class="va">dataStreamBrowser</span><span class="op">;</span></span></code></pre></div>
 <p>The code above will produce a figure that look like this:<br />
-<img src="DataStreamBrowser.png"></p></td>
+<img src="images/DataStreamBrowser.png"></p></td>
 </tr>
 </tbody>
 </table>
+
 
 [Go to MoBILAB
 classes](http://sccn.ucsd.edu/wiki/Mobilab_software#MoBILAB_classes)
@@ -949,7 +949,7 @@ smoothing, filtering, plotting, fft, and time frequency analysis.
 <span id="cb2-3"><a href="#cb2-3" aria-hidden="true"></a><span class="co">% hBrowser = plot( eegObj); </span></span></code></pre></div>
 <p><br />
 The code above will produce a figure that look like this:<br />
-<a href="Datastreambrowser.png" title="wikilink"><a href="file:datastreambrowser.png"><img src="DataStreamBrowser.png"></a></a></p></td>
+<a href="images/Datastreambrowser.png" title="wikilink"><a href="file:datastreambrowser.png"><img src="images/DataStreamBrowser.png"></a></a></p></td>
 </tr>
 <tr class="odd">
 <td><p>sgolayFilter</p></td>
@@ -1023,7 +1023,7 @@ The code above will produce a figure that look like this:<br />
 <span id="cb5-3"><a href="#cb5-3" aria-hidden="true"></a><span class="va">cutoff</span> <span class="op">=</span> [<span class="fl">1</span> <span class="fl">128</span>]<span class="op">;</span> <span class="co">% assuming the sampling rate is &gt; 256 Hz</span></span>
 <span id="cb5-4"><a href="#cb5-4" aria-hidden="true"></a><span class="va">b</span> <span class="op">=</span> <span class="va">eegObj</span>.<span class="va">firDesign</span>( <span class="va">filterOrder</span><span class="op">,</span> <span class="ss">&#39;bandpass&#39;</span><span class="op">,</span> <span class="va">cutoff</span><span class="op">,</span> <span class="va">true</span>)<span class="op">;</span></span></code></pre></div>
 <p>This code will produce the following figure:<br />
-<a href="Firdesign.png" title="wikilink"><a href="file:firdesign.png"><img src="FirDesign.png"></a></a></p></td>
+<a href="images/Firdesign.png" title="wikilink"><a href="file:firdesign.png"><img src="images/FirDesign.png"></a></a></p></td>
 </tr>
 <tr class="even">
 <td><p>filter</p></td>
@@ -1100,7 +1100,7 @@ Variant 2</p>
 <span id="cb7-15"><a href="#cb7-15" aria-hidden="true"></a><span class="co">% eegObj.samplingRate = eegObj.samplingRate/2; % downsample </span></span>
 <span id="cb7-16"><a href="#cb7-16" aria-hidden="true"></a><span class="co">% eegObj.samplingRate = eegObj.samplingRate*2; % upsample back to the original sampling rate</span></span></code></pre></div>
 <p>This code should produce something like this:<br />
-<a href="Resample.png" title="wikilink"><a href="file:resample.png"><img src="Resample.png"></a></a></p></td>
+<a href="images/Resample.png" title="wikilink"><a href="file:resample.png"><img src="images/Resample.png"></a></a></p></td>
 </tr>
 <tr class="even">
 <td><p>ica</p></td>
@@ -1147,7 +1147,7 @@ Variant 2</p>
 <span id="cb9-4"><a href="#cb9-4" aria-hidden="true"></a><span class="va">plotFlag</span> <span class="op">=</span> <span class="va">true</span><span class="op">;</span></span>
 <span id="cb9-5"><a href="#cb9-5" aria-hidden="true"></a>[<span class="va">psdData</span><span class="op">,</span><span class="va">frequency</span>] <span class="op">=</span> <span class="va">spectrum</span>( <span class="va">eegObj</span><span class="op">,</span> <span class="va">method</span><span class="op">,</span> <span class="va">channels</span><span class="op">,</span> <span class="va">plotFlag</span>)<span class="op">;</span></span></code></pre></div>
 <p>The PSD of EEG data could look like this:<br />
-<a href="Welch.png" title="wikilink"><a href="file:welch.png"><img src="Welch.png"></a></a><br />
+<a href="images/Welch.png" title="wikilink"><a href="file:welch.png"><img src="images/Welch.png"></a></a><br />
 Observe that this an EEG that has been bandpassed between 1 and 128 Hz, it contains line noise (the peak at 60 Hz) and possible leaks from EMG, eye movements, etc.</p></td>
 </tr>
 <tr class="even">
@@ -1189,6 +1189,7 @@ Observe that this an EEG that has been bandpassed between 1 and 128 Hz, it conta
 </tr>
 </tbody>
 </table>
+
 
 [Go to MoBILAB
 classes](http://sccn.ucsd.edu/wiki/Mobilab_software#MoBILAB_classes)
@@ -1318,7 +1319,7 @@ or average between gray and white matter). Inherited from <a href="https://githu
 <td><div class="sourceCode" id="cb3"><pre class="sourceCode matlab"><code class="sourceCode matlab"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true"></a><span class="va">eegObj</span>  <span class="op">=</span> <span class="va">mobilab</span>.<span class="va">allStreams</span>.<span class="va">item</span>{ <span class="va">eegItem</span> }<span class="op">;</span></span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true"></a><span class="va">hFigure</span> <span class="op">=</span> <span class="va">plotMontage</span>( <span class="va">eegObj</span> )<span class="op">;</span></span></code></pre></div>
 <p>This code should produce a figure like this:<br />
-<a href="Plotmontage.png" title="wikilink"><a href="file:plotmontage.png"><img src="PlotMontage.png"></a></a></p></td>
+<a href="images/Plotmontage.png" title="wikilink"><a href="file:plotmontage.png"><img src="images/PlotMontage.png"></a></a></p></td>
 </tr>
 <tr class="even">
 <td><p>plotHeadModel</p></td>
@@ -1332,7 +1333,7 @@ or average between gray and white matter). Inherited from <a href="https://githu
 <td><div class="sourceCode" id="cb4"><pre class="sourceCode matlab"><code class="sourceCode matlab"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true"></a><span class="va">eegObj</span>  <span class="op">=</span> <span class="va">mobilab</span>.<span class="va">allStreams</span>.<span class="va">item</span>{ <span class="va">eegItem</span> }<span class="op">;</span></span>
 <span id="cb4-2"><a href="#cb4-2" aria-hidden="true"></a><span class="va">hFigure</span> <span class="op">=</span> <span class="va">plotHeadModel</span>( <span class="va">eegObj</span> )<span class="op">;</span></span></code></pre></div>
 <p>The head model will look like this:<br />
-<a href="Plotheadmodel.png" title="wikilink"><a href="file:plotheadmodel.png"><img src="PlotHeadModel.png"></a></a></p></td>
+<a href="images/Plotheadmodel.png" title="wikilink"><a href="file:plotheadmodel.png"><img src="images/PlotHeadModel.png"></a></a></p></td>
 </tr>
 <tr class="odd">
 <td><p>artifactsRejection</p></td>
@@ -1385,7 +1386,7 @@ or average between gray and white matter). Inherited from <a href="https://githu
 <td><div class="sourceCode" id="cb6"><pre class="sourceCode matlab"><code class="sourceCode matlab"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true"></a><span class="va">eegObj</span> <span class="op">=</span> <span class="va">mobilab</span>.<span class="va">allStreams</span>.<span class="va">item</span>{ <span class="va">eegItem</span> }<span class="op">;</span></span>
 <span id="cb6-2"><a href="#cb6-2" aria-hidden="true"></a><span class="va">eegObj</span>.<span class="va">plotOnScalp</span><span class="op">;</span></span></code></pre></div>
 <p>This method will pop-up a browser window like this:<br />
-<a href="Plotonscalp.png" title="wikilink"><a href="file:plotonscalp.png"><img src="PlotOnScalp.png"></a></a></p></td>
+<a href="images/Plotonscalp.png" title="wikilink"><a href="file:plotonscalp.png"><img src="images/PlotOnScalp.png"></a></a></p></td>
 </tr>
 <tr class="odd">
 <td><p>computeLeadFieldBEM</p></td>
@@ -1453,7 +1454,7 @@ References:<br />
 <span id="cb8-5"><a href="#cb8-5" aria-hidden="true"></a>                                   <span class="co">% in 1537 samples</span></span>
 <span id="cb8-6"><a href="#cb8-6" aria-hidden="true"></a><span class="va">V</span> <span class="op">=</span> <span class="va">eegObj</span>.<span class="va">data</span>( <span class="va">latency</span><span class="op">,</span> <span class="op">:</span>)<span class="op">&#39;;</span>     <span class="co">% correspondent topographical maps</span></span></code></pre></div>
 <p><br />
-<img src="Pcd_c.png"><br />
+<img src="images/Pcd_c.png"><br />
 The figure shows the topographic and estimated cortical PCD maps at selected latencies.<br />
 All maps where computed using the code above. Observe how the center of the activity moves<br />
 from the place where the Temporal, Angular and Supra-marginal Gyrus meet going up via the<br />
@@ -1482,7 +1483,7 @@ Parietal Inferior Gyrus, to Postcentral Precentral and Frontal areas.</p></td>
 <span id="cb9-4"><a href="#cb9-4" aria-hidden="true"></a><span class="va">eegObj</span>.<span class="va">plotOnModel</span>( <span class="va">J</span><span class="op">,</span> <span class="va">V</span>)<span class="op">;</span></span></code></pre></div>
 <p><br />
 The figure will look like this:<br />
-<a href="Hms.png" title="wikilink"><a href="file:hms.png"><img src="Hms.png"></a></a></p></td>
+<a href="images/Hms.png" title="wikilink"><a href="file:hms.png"><img src="images/Hms.png"></a></a></p></td>
 </tr>
 </tbody>
 </table>
