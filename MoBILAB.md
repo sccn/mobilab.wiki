@@ -5,7 +5,7 @@ Mobilab is a multimodal data browser and motion capture data
 preprocessor for XDF format data.
 
 
-![<File:Ms_browser.png>](Ms_browser.png)
+![<File:Ms_browser.png>](images/Ms_browser.png)
 
 
 Introduction
@@ -296,7 +296,7 @@ convention of calling 'mobilab' to objects from this class.
 <span id="cb3-6"><a href="#cb3-6" aria-hidden="true"></a><span class="co">% progress bar.</span></span>
 <span id="cb3-7"><a href="#cb3-7" aria-hidden="true"></a><span class="co">% </span></span>
 <span id="cb3-8"><a href="#cb3-8" aria-hidden="true"></a><span class="va">obj</span>.<span class="va">initStatusbar</span>( <span class="fl">1</span><span class="op">,</span> <span class="va">obj</span>.<span class="va">numberOfChannels</span><span class="op">,</span><span class="ss">&#39;Filtering...&#39;</span>)</span></code></pre></div>
-<p><a href="Mobilab_initstatusbar.png" title="wikilink"><img src="Mobilab_initStatusbar.png"></a></p></td>
+<p><a href="images/Mobilab_initstatusbar.png" title="wikilink"><img src="images/Mobilab_initStatusbar.png"></a></p></td>
 </tr>
 <tr class="even">
 <td><p>statusbar</p></td>
