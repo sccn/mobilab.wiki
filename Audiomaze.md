@@ -38,8 +38,7 @@ motion tracker data from one session of one participant. [from here
 (total 332MB)](ftp://sccn.ucsd.edu/pub/audiomaze/audiomazeDemoData.zip).
 
 Download EEGLAB plugin to process the above data
-[motionTrackerCorrectionTool1.00](https://github.com/sccn/mobilab/wiki/files/MotionTrackerCorrectionTool1.00.zip‎).
-To use this plugin, please follow the standard EEGLAB plugin procedure
+[motionTrackerCorrectionTool1.00](https://github.com/sccn/mobilab/wiki/files/MotionTrackerCorrectionTool1.00.zip‎). To use this plugin, please follow the standard EEGLAB plugin procedure
 to use it i.e., unzipping it first, then locate it the folder under
 /(EEGLABroot)/eeglab/plugins and reboot EEGLAB. Under 'Tools' menu,
 there appears 'Motion Tracker Correction Tool'. The algorithm and the
