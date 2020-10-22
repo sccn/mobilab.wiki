@@ -1,4 +1,4 @@
-See [Notes](/EEGLAB_Mobilab_notes "wikilink") about current meetings and
+See [Notes](https://github.com/sccn/mobilab/wiki/Notes) about current meetings and
 test data.
 
 Mobilab is a multimodal data browser and motion capture data
