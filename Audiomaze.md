@@ -38,7 +38,7 @@ motion tracker data from one session of one participant. [from here
 (total 332MB)](ftp://sccn.ucsd.edu/pub/audiomaze/audiomazeDemoData.zip).
 
 Download EEGLAB plugin to process the above data
-[motionTrackerCorrectionTool1.00](motionTrackerCorrectionTool1.00.zip‎).
+[motionTrackerCorrectionTool1.00](MotionTrackerCorrectionTool1.00.zip‎).
 To use this plugin, please follow the standard EEGLAB plugin procedure
 to use it i.e., unzipping it first, then locate it the folder under
 /(EEGLABroot)/eeglab/plugins and reboot EEGLAB. Under 'Tools' menu,
@@ -60,7 +60,7 @@ Download movies demonstrating the effect of motion tracker correction:
 processing pipeline. The difference from the above is that it is not
 wrapped up as a EEGLAB plugin but Matlab functions. For non-rigid-body
 marker correction, it uses neural network. [updated preprocessing
-pipeline](updatedPreprocessingPipeline.zip‎)
+pipeline](UpdatedPreprocessingPipeline.zip‎)
 
 Acknowledgement
 ---------------
