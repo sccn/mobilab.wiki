@@ -296,7 +296,7 @@ convention of calling 'mobilab' to objects from this class.
 <span id="cb3-6"><a href="#cb3-6" aria-hidden="true"></a><span class="co">% progress bar.</span></span>
 <span id="cb3-7"><a href="#cb3-7" aria-hidden="true"></a><span class="co">% </span></span>
 <span id="cb3-8"><a href="#cb3-8" aria-hidden="true"></a><span class="va">obj</span>.<span class="va">initStatusbar</span>( <span class="fl">1</span><span class="op">,</span> <span class="va">obj</span>.<span class="va">numberOfChannels</span><span class="op">,</span><span class="ss">&#39;Filtering...&#39;</span>)</span></code></pre></div>
-<p><a href="Mobilab_initstatusbar.png" title="wikilink"><img src="mobilab_initstatusbar.png"></a></p></td>
+<p><a href="Mobilab_initstatusbar.png" title="wikilink"><img src="Mobilab_initStatusbar.png"></a></p></td>
 </tr>
 <tr class="even">
 <td><p>statusbar</p></td>
@@ -321,7 +321,7 @@ convention of calling 'mobilab' to objects from this class.
 <span id="cb4-8"><a href="#cb4-8" aria-hidden="true"></a>   <span class="co">% filter obj.data(:, channel) </span></span>
 <span id="cb4-9"><a href="#cb4-9" aria-hidden="true"></a>   <span class="va">obj</span>.<span class="va">statusbar</span>( <span class="va">channel</span> )<span class="op">;</span></span>
 <span id="cb4-10"><a href="#cb4-10" aria-hidden="true"></a><span class="kw">end</span></span></code></pre></div>
-<p><a href="Mobilab_statusbar.png" title="wikilink"><img src="mobilab_statusbar.png"></a></p></td>
+<p><a href="Mobilab_statusbar.png" title="wikilink"><img src="Mobilab_statusbar.png"></a></p></td>
 </tr>
 </tbody>
 </table>
@@ -1023,7 +1023,7 @@ The code above will produce a figure that look like this:<br />
 <span id="cb5-3"><a href="#cb5-3" aria-hidden="true"></a><span class="va">cutoff</span> <span class="op">=</span> [<span class="fl">1</span> <span class="fl">128</span>]<span class="op">;</span> <span class="co">% assuming the sampling rate is &gt; 256 Hz</span></span>
 <span id="cb5-4"><a href="#cb5-4" aria-hidden="true"></a><span class="va">b</span> <span class="op">=</span> <span class="va">eegObj</span>.<span class="va">firDesign</span>( <span class="va">filterOrder</span><span class="op">,</span> <span class="ss">&#39;bandpass&#39;</span><span class="op">,</span> <span class="va">cutoff</span><span class="op">,</span> <span class="va">true</span>)<span class="op">;</span></span></code></pre></div>
 <p>This code will produce the following figure:<br />
-<a href="Firdesign.png" title="wikilink"><a href="file:firdesign.png"><img src="Firdesign.png"></a></a></p></td>
+<a href="Firdesign.png" title="wikilink"><a href="file:firdesign.png"><img src="FirDesign.png"></a></a></p></td>
 </tr>
 <tr class="even">
 <td><p>filter</p></td>
@@ -1318,7 +1318,7 @@ or average between gray and white matter). Inherited from <a href="https://githu
 <td><div class="sourceCode" id="cb3"><pre class="sourceCode matlab"><code class="sourceCode matlab"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true"></a><span class="va">eegObj</span>  <span class="op">=</span> <span class="va">mobilab</span>.<span class="va">allStreams</span>.<span class="va">item</span>{ <span class="va">eegItem</span> }<span class="op">;</span></span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true"></a><span class="va">hFigure</span> <span class="op">=</span> <span class="va">plotMontage</span>( <span class="va">eegObj</span> )<span class="op">;</span></span></code></pre></div>
 <p>This code should produce a figure like this:<br />
-<a href="Plotmontage.png" title="wikilink"><a href="file:plotmontage.png"><img src="Plotmontage.png"></a></a></p></td>
+<a href="Plotmontage.png" title="wikilink"><a href="file:plotmontage.png"><img src="PlotMontage.png"></a></a></p></td>
 </tr>
 <tr class="even">
 <td><p>plotHeadModel</p></td>
@@ -1332,7 +1332,7 @@ or average between gray and white matter). Inherited from <a href="https://githu
 <td><div class="sourceCode" id="cb4"><pre class="sourceCode matlab"><code class="sourceCode matlab"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true"></a><span class="va">eegObj</span>  <span class="op">=</span> <span class="va">mobilab</span>.<span class="va">allStreams</span>.<span class="va">item</span>{ <span class="va">eegItem</span> }<span class="op">;</span></span>
 <span id="cb4-2"><a href="#cb4-2" aria-hidden="true"></a><span class="va">hFigure</span> <span class="op">=</span> <span class="va">plotHeadModel</span>( <span class="va">eegObj</span> )<span class="op">;</span></span></code></pre></div>
 <p>The head model will look like this:<br />
-<a href="Plotheadmodel.png" title="wikilink"><a href="file:plotheadmodel.png"><img src="Plotheadmodel.png"></a></a></p></td>
+<a href="Plotheadmodel.png" title="wikilink"><a href="file:plotheadmodel.png"><img src="PlotHeadModel.png"></a></a></p></td>
 </tr>
 <tr class="odd">
 <td><p>artifactsRejection</p></td>
@@ -1385,7 +1385,7 @@ or average between gray and white matter). Inherited from <a href="https://githu
 <td><div class="sourceCode" id="cb6"><pre class="sourceCode matlab"><code class="sourceCode matlab"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true"></a><span class="va">eegObj</span> <span class="op">=</span> <span class="va">mobilab</span>.<span class="va">allStreams</span>.<span class="va">item</span>{ <span class="va">eegItem</span> }<span class="op">;</span></span>
 <span id="cb6-2"><a href="#cb6-2" aria-hidden="true"></a><span class="va">eegObj</span>.<span class="va">plotOnScalp</span><span class="op">;</span></span></code></pre></div>
 <p>This method will pop-up a browser window like this:<br />
-<a href="Plotonscalp.png" title="wikilink"><a href="file:plotonscalp.png"><img src="Plotonscalp.png"></a></a></p></td>
+<a href="Plotonscalp.png" title="wikilink"><a href="file:plotonscalp.png"><img src="PlotOnScalp.png"></a></a></p></td>
 </tr>
 <tr class="odd">
 <td><p>computeLeadFieldBEM</p></td>
