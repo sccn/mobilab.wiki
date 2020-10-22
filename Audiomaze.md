@@ -1,4 +1,4 @@
-![400px\|](wire18.jpg)
+![400px\|](images/wire18.jpg)
 
 What is Audiomaze?
 ------------------
@@ -24,21 +24,21 @@ Report at Collaborative Research in Computational Neuroscience (CRCNS) 2017 Annu
 [Access to the pdf
 file.](https://crcns2017.worldeventsforum.net/wp-content/uploads/2017/07/CRCNS-2017-Abstracts-Book-Jun-12.pdf)
 
-![300px\|](crcns2017_01.jpg)
-![300px\|](crcns2017_02.jpg)
-![300px\|](crcns2017_03.jpg)
+![300px\|](images/crcns2017_01.jpg)
+![300px\|](images/crcns2017_02.jpg)
+![300px\|](images/crcns2017_03.jpg)
 
 Download Links for Demo Data and Proof-of-concept EEGLAB Plugin (05/16/2020 updated)
 ------------------------------------------------------------------------------------
 
-![300px\|](gui.png)
+![300px\|](images/gui.png)
 
 Download EEGLAB .set and .fdt files that contains 128-ch EEG plug 32-ch
 motion tracker data from one session of one participant. [from here
 (total 332MB)](ftp://sccn.ucsd.edu/pub/audiomaze/audiomazeDemoData.zip).
 
 Download EEGLAB plugin to process the above data
-[motionTrackerCorrectionTool1.00](MotionTrackerCorrectionTool1.00.zip‎).
+[motionTrackerCorrectionTool1.00](files/MotionTrackerCorrectionTool1.00.zip‎).
 To use this plugin, please follow the standard EEGLAB plugin procedure
 to use it i.e., unzipping it first, then locate it the folder under
 /(EEGLABroot)/eeglab/plugins and reboot EEGLAB. Under 'Tools' menu,
@@ -60,7 +60,7 @@ Download movies demonstrating the effect of motion tracker correction:
 processing pipeline. The difference from the above is that it is not
 wrapped up as a EEGLAB plugin but Matlab functions. For non-rigid-body
 marker correction, it uses neural network. [updated preprocessing
-pipeline](UpdatedPreprocessingPipeline.zip‎)
+pipeline](files/UpdatedPreprocessingPipeline.zip‎)
 
 Acknowledgement
 ---------------
@@ -84,4 +84,4 @@ and the amount of jitter is trivial. However, I found that this is a
 dangerous assumption after experiencing with several MoBI projects. I
 recommend people check what they have in the raw data BEFORE applying
 linear regression on time stamp data. For detail, see [this
-slide](How_to_make_irregular_and_missing_sampling_points_uniform_in_LSL_data.pdf).
+slide](files/How_to_make_irregular_and_missing_sampling_points_uniform_in_LSL_data.pdf).
